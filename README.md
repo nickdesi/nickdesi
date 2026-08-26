@@ -54,9 +54,16 @@ Je transforme des besoins terrain en outils utiles, maintenus et utilisés.
 | | 🏗️ **FFBB Data Client** | 🛡️ **unbound-adguard-installer** |
 |:---:|:---|:---|
 | **Quoi** | Client officieux pour structurer l'accès à l'API FFBB | DNS souverain en une commande |
-| **Détails** | Le socle technique pour explorer compétitions, organismes, équipes et résultats | Unbound + AdGuard Home : résolution récursive et filtrage pubs/trackers, sans cloud |
-| **Stack** | `Python` | `Shell` `Self-hosted` |
+| **Détails** | Le socle technique pour explorer compétitions, organismes, équipes et résultats | Unbound + AdGuard Home (< 60MB RAM) : résolution DoT port 853, DNSSEC & filtrage récursif |
+| **Stack** | `Python` `Pydantic` | `Alpine Linux` `Shell` `Proxmox` |
 | **Liens** | [Repo](https://github.com/nickdesi/ffbb-data-client) | [Repo](https://github.com/nickdesi/unbound-adguard-installer) |
+
+| | ⚡ **ZipAI** | 🕹️ **InsertCoin** |
+|:---:|:---|:---|
+| **Quoi** | Optimiseur de tokens ultra-dense pour agents IA | Gestionnaire de collection retrogaming local-first |
+| **Détails** | Prompt caching statique, compression de logs et payloads JSON minifiés (-50% à -90% tokens) | Interface arcade fluide, persistance localStorage, déployable en 1-click Docker/Coolify |
+| **Stack** | `Markdown` `Context Engineering` | `React` `Vite` `Tailwind CSS` `Docker` |
+| **Liens** | [Repo](https://github.com/nickdesi/ZipAI) | [Repo](https://github.com/nickdesi/InsertCoin) |
 
 </div>
 
