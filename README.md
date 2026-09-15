@@ -11,6 +11,7 @@ Je transforme des besoins terrain en outils utiles, maintenus et utilisés.
 
 <a href="https://hoops63.desimone.fr"><img src="https://img.shields.io/badge/Hoops63-Blog%20basket-E57000?style=for-the-badge&logo=ghost&logoColor=white" alt="Hoops63" /></a>
 <a href="https://gerzatlive.desimone.fr"><img src="https://img.shields.io/badge/Gerzat%20Live-Transport%20temps%20réel-007ACC?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Gerzat Live" /></a>
+<a href="https://scba.desimone.fr"><img src="https://img.shields.io/badge/SCBA%20Bénévolat-PWA%20Club-10B981?style=for-the-badge&logo=react&logoColor=white" alt="SCBA Bénévolat" /></a>
 <a href="https://github.com/nickdesi/FFBB-MCP-Server"><img src="https://img.shields.io/badge/FFBB%20MCP-Premier%20serveur%20MCP%20FFBB-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="FFBB MCP" /></a>
 
 <br /><br />
@@ -58,12 +59,19 @@ Je transforme des besoins terrain en outils utiles, maintenus et utilisés.
 | **Stack** | `Python` `Pydantic` | `Alpine Linux` `Shell` `Proxmox` |
 | **Liens** | [Repo](https://github.com/nickdesi/ffbb-data-client) | [Repo](https://github.com/nickdesi/unbound-adguard-installer) |
 
-| | ⚡ **ZipAI** | 🕹️ **InsertCoin** |
+| | 🤝 **SCBA Bénévolat** | ⚡ **ZipAI** |
 |:---:|:---|:---|
-| **Quoi** | Optimiseur de tokens ultra-dense pour agents IA | Gestionnaire de collection retrogaming local-first |
-| **Détails** | Prompt caching statique, compression de logs et payloads JSON minifiés (-50% à -90% tokens) | Interface arcade fluide, persistance localStorage, déployable en 1-click Docker/Coolify |
-| **Stack** | `Markdown` `Context Engineering` | `React` `Vite` `Tailwind CSS` `Docker` |
-| **Liens** | [Repo](https://github.com/nickdesi/ZipAI) | [Repo](https://github.com/nickdesi/InsertCoin) |
+| **Quoi** | Gestion du bénévolat & covoiturage pour club FFBB | Optimiseur de tokens ultra-dense pour agents IA |
+| **Détails** | Planning des tables de marque, buvette, arbitrage, inscriptions en temps réel et covoiturages clubs (SCBA) | Prompt caching statique, compression de logs et payloads JSON minifiés (-50% à -90% tokens) |
+| **Stack** | `React` `TypeScript` `Firebase` `Tailwind CSS` | `Markdown` `Context Engineering` |
+| **Liens** | [Repo](https://github.com/nickdesi/SCBA-Benevolat) • [App](https://scba.desimone.fr) | [Repo](https://github.com/nickdesi/ZipAI) |
+
+| | 🕹️ **InsertCoin** | 🌦️ **Infoclimat HACS** |
+|:---:|:---|:---|
+| **Quoi** | Gestionnaire de collection retrogaming local-first | Intégration météo Home Assistant (StatIC & SYNOP) |
+| **Détails** | Interface arcade fluide, persistance localStorage, déployable en 1-click Docker/Coolify | Données météo françaises ultra-locales en temps réel, capteurs dynamiques et support HACS |
+| **Stack** | `React` `Vite` `Tailwind CSS` `Docker` | `Python` `Home Assistant` `HACS` |
+| **Liens** | [Repo](https://github.com/nickdesi/InsertCoin) | [Repo](https://github.com/nickdesi/home-assistant-infoclimat) |
 
 </div>
 
@@ -131,6 +139,7 @@ flowchart LR
 
 <a href="https://github.com/nickdesi"><img src="https://img.shields.io/badge/GitHub-nickdesi-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 <a href="https://gerzatlive.desimone.fr"><img src="https://img.shields.io/badge/Gerzat%20Live-007ACC?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Gerzat Live" /></a>
+<a href="https://scba.desimone.fr"><img src="https://img.shields.io/badge/SCBA%20Bénévolat-10B981?style=for-the-badge&logo=react&logoColor=white" alt="SCBA Bénévolat" /></a>
 <a href="https://hoops63.desimone.fr"><img src="https://img.shields.io/badge/Hoops63-E57000?style=for-the-badge&logo=ghost&logoColor=white" alt="Hoops63" /></a>
 <a href="https://github.com/nickdesi/nickdesi/security"><img src="https://img.shields.io/badge/Security-Policy-blue.svg" alt="Security Policy" /></a>
 
@@ -147,6 +156,6 @@ flowchart LR
 > Note de maintenance pour la présentation du dépôt profil.
 
 - **Description suggérée :** `Builder open data · MCP · basketball · self-hosted — outils utiles maintenus et utilisés depuis Clermont-Ferrand.`
-- **Topics suggérés :** `open-data`, `mcp`, `self-hosted`, `python`, `typescript`, `nextjs`, `dns`, `home-assistant`, `proxmox`, `claude-code`, `ai-agents`, `basketball`, `france`, `ffbb`
+- **Topics suggérés :** `clermont-ferrand`, `auvergne`, `gerzat`, `open-data`, `mcp`, `fastmcp`, `self-hosted`, `python`, `typescript`, `nextjs`, `dns`, `home-assistant`, `proxmox`, `claude-code`, `ai-agents`, `basketball`, `france`, `ffbb`
 
 🔒 Une **politique de sécurité** est disponible dans [SECURITY.md](SECURITY.md) : merci d'utiliser une *GitHub Security Advisory* privée pour tout signalement.
