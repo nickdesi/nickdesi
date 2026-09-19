@@ -59,12 +59,12 @@ Je transforme des besoins terrain en outils utiles, maintenus et utilisés.
 | **Stack** | `Python` `Pydantic` | `Alpine Linux` `Shell` `Proxmox` |
 | **Liens** | [Repo](https://github.com/nickdesi/ffbb-data-client) | [Repo](https://github.com/nickdesi/unbound-adguard-installer) |
 
-| | 🤝 **SCBA Bénévolat** | ⚡ **ZipAI** |
+| | 🤝 **SCBA Bénévolat** | 🏀 **Hoops63** |
 |:---:|:---|:---|
-| **Quoi** | Gestion du bénévolat & covoiturage pour club FFBB | Optimiseur de tokens ultra-dense pour agents IA |
-| **Détails** | Planning des tables de marque, buvette, arbitrage, inscriptions en temps réel et covoiturages clubs (SCBA) | Prompt caching statique, compression de logs et payloads JSON minifiés (-50% à -90% tokens) |
-| **Stack** | `React` `TypeScript` `Firebase` `Tailwind CSS` | `Markdown` `Context Engineering` |
-| **Liens** | [Repo](https://github.com/nickdesi/SCBA-Benevolat) • [App](https://scba.desimone.fr) | [Repo](https://github.com/nickdesi/ZipAI) |
+| **Quoi** | Gestion du bénévolat & covoiturage pour club FFBB | Média & GameCenter basket amateur (63) |
+| **Détails** | Planning des tables de marque, buvette, arbitrage, inscriptions en temps réel et covoiturages clubs (SCBA) | Chroniques au ton TrashTalk, résultats et classements FFBB en direct, affiches de match automatisées |
+| **Stack** | `React` `TypeScript` `Firebase` `Tailwind CSS` | `WordPress` `PHP` `Proxmox LXC` `Zoraxy` |
+| **Liens** | [Repo](https://github.com/nickdesi/SCBA-Benevolat) • [App](https://scba.desimone.fr) | [Site](https://hoops63.desimone.fr) |
 
 | | 🕹️ **InsertCoin** | 🌦️ **Infoclimat HACS** |
 |:---:|:---|:---|
