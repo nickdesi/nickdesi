@@ -138,6 +138,7 @@ flowchart LR
 <br />
 
 <a href="https://github.com/nickdesi"><img src="https://img.shields.io/badge/GitHub-nickdesi-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+<a href="https://github.com/sponsors/nickdesi"><img src="https://img.shields.io/badge/Sponsor-GitHub%20Sponsors-EA4AAA?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="GitHub Sponsors" /></a>
 <a href="https://ko-fi.com/nickdesi"><img src="https://img.shields.io/badge/Ko--fi-Soutenir-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white" alt="Ko-fi" /></a>
 <a href="https://gerzatlive.desimone.fr"><img src="https://img.shields.io/badge/Gerzat%20Live-007ACC?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Gerzat Live" /></a>
 <a href="https://scba.desimone.fr"><img src="https://img.shields.io/badge/SCBA%20Bénévolat-10B981?style=for-the-badge&logo=react&logoColor=white" alt="SCBA Bénévolat" /></a>
