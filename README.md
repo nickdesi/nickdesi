@@ -14,6 +14,11 @@ Je transforme des besoins terrain en outils utiles, maintenus et utilisés.
 <a href="https://scba.desimone.fr"><img src="https://img.shields.io/badge/SCBA%20Bénévolat-PWA%20Club-10B981?style=for-the-badge&logo=react&logoColor=white" alt="SCBA Bénévolat" /></a>
 <a href="https://github.com/nickdesi/FFBB-MCP-Server"><img src="https://img.shields.io/badge/FFBB%20MCP-Premier%20serveur%20MCP%20FFBB-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="FFBB MCP" /></a>
 
+<br />
+
+<a href="https://github.com/sponsors/nickdesi"><img src="https://img.shields.io/badge/Sponsor-GitHub%20Sponsors-EA4AAA?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="GitHub Sponsors" /></a>
+<a href="https://ko-fi.com/nickdesi"><img src="https://img.shields.io/badge/Ko--fi-Soutenir-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white" alt="Ko-fi" /></a>
+
 <br /><br />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&pause=1100&color=E57000&center=true&vCenter=true&width=760&lines=Je+pars+d%27un+besoin+terrain+%E2%86%92+je+livre+un+outil+qui+tourne;Premier+serveur+MCP+pour+les+donn%C3%A9es+FFBB;Open+data+local%2C+basket+fran%C3%A7ais+et+infra+self-hosted;Pas+d%C3%A9veloppeur+de+m%C3%A9tier.+Builder+par+usage." alt="Typing SVG" />
