@@ -50,12 +50,12 @@ Je transforme des besoins terrain en outils utiles, maintenus et utilisés.
 
 <div align="center">
 
-| | 🏀 **FFBB MCP Server** | 🚌 **Gerzat Live** |
+| 🚌 **Gerzat Live** |
 |:---:|:---|:---|
-| **Quoi** | Premier serveur MCP connecté aux données FFBB | Transport temps réel hyperlocal pour Gerzat |
+| **Quoi** | Transport temps réel hyperlocal pour Gerzat |
 | **Détails** | Scores, classements, calendriers, clubs, salles et bilans d'équipes directement depuis un agent IA | Départs bus T2C, trains TER, carte live E1, favoris, PWA et indicateurs de fraîcheur |
-| **Stack** | `Python` `MCP` | `TypeScript` `Next.js` |
-| **Liens** | [Repo](https://github.com/nickdesi/FFBB-MCP-Server) | [Repo](https://github.com/nickdesi/BusTrainGerzat) • [App](https://gerzatlive.desimone.fr) |
+| **Stack** | `TypeScript` `Next.js` |
+| **Liens** | [Repo](https://github.com/nickdesi/BusTrainGerzat) • [App](https://gerzatlive.desimone.fr) |
 
 | | 🏗️ **FFBB Data Client** | 🛡️ **unbound-adguard-installer** |
 |:---:|:---|:---|
